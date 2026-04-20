@@ -1,0 +1,116 @@
+.como-funciona {
+  position: relative;
+  overflow: hidden;
+  background: #080810;
+  padding: clamp(64px, 10vw, 100px) clamp(20px, 5vw, 52px);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.como-funciona .concrete-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/concrete.jpg');
+  background-size: cover;
+  background-position: center;
+  /* Sin mix-blend-mode: sobre #080810 la textura se lee mejor */
+  opacity: 0.42;
+  z-index: 0;
+  pointer-events: none;
+  filter: contrast(1.08) brightness(1.06);
+}
+
+.como-funciona .content {
+  position: relative;
+  z-index: 1;
+}
+
+.como-funciona .section-tag {
+  font-size: 11px;
+  color: #4a8fff;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.como-funciona h2 {
+  font-size: clamp(1.75rem, 5vw, 42px);
+  font-weight: 500;
+  letter-spacing: -1.2px;
+  color: #fff;
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+
+.como-funciona .section-sub {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.35);
+  line-height: 1.65;
+  margin: 0 0 72px;
+  max-width: 560px;
+}
+
+.como-funciona .steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .como-funciona .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .como-funciona .steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.como-funciona .step {
+  background: rgba(8, 8, 16, 0.7);
+  padding: 40px 32px 52px;
+  transition: background 0.2s;
+  cursor: default;
+  min-width: 0;
+  backdrop-filter: blur(6px);
+}
+
+.como-funciona .step:hover {
+  background: rgba(14, 14, 26, 0.8);
+}
+
+.como-funciona .step-num {
+  font-size: clamp(2.5rem, 6vw, 52px);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.05);
+  letter-spacing: -2px;
+  line-height: 1;
+  margin-bottom: 24px;
+}
+
+.como-funciona .step-line {
+  width: 28px;
+  height: 1px;
+  background: #4a8fff;
+  margin-bottom: 22px;
+}
+
+.como-funciona .step h3 {
+  font-size: 28px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -0.5px;
+  margin: 0 0 10px;
+}
+
+.como-funciona .step p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.38);
+  line-height: 1.75;
+  margin: 0;
+}

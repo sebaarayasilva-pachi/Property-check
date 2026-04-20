@@ -1,0 +1,108 @@
+.cuando-usar {
+  background: #080810;
+  padding: clamp(64px, 10vw, 100px) clamp(20px, 5vw, 52px);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.cuando-usar .section-tag {
+  font-size: 11px;
+  color: #4a8fff;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.cuando-usar h2 {
+  font-size: clamp(1.75rem, 5vw, 42px);
+  font-weight: 500;
+  letter-spacing: -1.2px;
+  color: #fff;
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+
+.cuando-usar .section-sub {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.35);
+  line-height: 1.65;
+  margin: 0 0 64px;
+  max-width: 560px;
+}
+
+.cuando-usar .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+@media (min-width: 900px) {
+  .cuando-usar .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cuando-usar .card {
+  background: #080810;
+  padding: 40px 36px 56px;
+  position: relative;
+  transition: background 0.2s;
+  cursor: default;
+  min-width: 0;
+}
+
+.cuando-usar .card:hover {
+  background: #0e0e1a;
+}
+
+.cuando-usar .card-line {
+  width: 28px;
+  height: 1px;
+  background: #4a8fff;
+  margin-bottom: 24px;
+}
+
+.cuando-usar .card h3 {
+  font-size: 28px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+}
+
+.cuando-usar .card p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.38);
+  line-height: 1.75;
+  margin: 0;
+}
+
+.cuando-usar .card-arrow {
+  position: absolute;
+  bottom: 32px;
+  right: 32px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s;
+}
+
+.cuando-usar .card:hover .card-arrow {
+  border-color: rgba(74, 143, 255, 0.5);
+}
+
+.cuando-usar .card-arrow svg {
+  stroke: rgba(255, 255, 255, 0.25);
+  transition: stroke 0.2s;
+}
+
+.cuando-usar .card:hover .card-arrow svg {
+  stroke: #4a8fff;
+}
