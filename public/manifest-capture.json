@@ -1,0 +1,18 @@
+{
+  "name": "PropertyCheck Captura",
+  "short_name": "PC Captura",
+  "description": "Captura guiada de fotos para inspecciones",
+  "start_url": "/captura.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#0B1220",
+  "icons": [
+    {
+      "src": "/logo%20propertycheck.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

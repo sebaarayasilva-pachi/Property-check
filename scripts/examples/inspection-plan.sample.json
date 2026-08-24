@@ -1,0 +1,91 @@
+{
+  "inspectionPlanId": "property_chk_inspection_plan_v1",
+  "name": "Inspection Plan Property-chk",
+  "version": "1.0",
+  "description": "Ejemplo mínimo para transformar plan a slots de captura.",
+  "inspectionType": "visual_no_invasiva",
+  "controlTypes": [
+    "foto",
+    "pregunta",
+    "prueba",
+    "pregunta_foto",
+    "prueba_foto"
+  ],
+  "resultOptions": [
+    "correcto",
+    "con_hallazgo",
+    "no_aplica",
+    "no_evaluable",
+    "no_probado_por_seguridad"
+  ],
+  "generalSafetyRule": "No manipular instalaciones en condiciones inseguras.",
+  "items": [
+    {
+      "id": 1,
+      "zona": "Acceso exterior",
+      "control": "Fachada principal",
+      "tipo": "foto",
+      "obligatoria": "si",
+      "kpi": "Fachadas y terminaciones exteriores",
+      "instruccion": "Fotografiar la fachada completa de la propiedad.",
+      "componentesRevisados": [
+        "Estucos",
+        "Pintura exterior",
+        "Fisuras visibles"
+      ],
+      "evidenciaRequerida": "Foto general de fachada.",
+      "resultadoEsperado": [
+        "correcto",
+        "con_hallazgo",
+        "no_evaluable"
+      ]
+    },
+    {
+      "id": 2,
+      "zona": "Living / comedor",
+      "control": "Enchufes / interruptores visibles",
+      "tipo": "prueba_foto",
+      "obligatoria": "si",
+      "kpi": "Instalaciones eléctricas",
+      "pregunta": "¿Funcionan los enchufes e interruptores visibles probados en el recinto?",
+      "accionInspector": "Probar interruptores de iluminación y al menos un enchufe visible con tester o equipo simple.",
+      "instruccion": "Fotografiar enchufe o interruptor principal del recinto.",
+      "componentesRevisados": [
+        "Tapas",
+        "Cajas",
+        "Daño visible",
+        "Funcionamiento de interruptores",
+        "Funcionamiento de enchufes"
+      ],
+      "evidenciaRequerida": "Foto del enchufe o interruptor.",
+      "resultadoEsperado": [
+        "correcto",
+        "con_hallazgo",
+        "no_evaluable",
+        "no_probado_por_seguridad"
+      ]
+    },
+    {
+      "id": 3,
+      "zona": "Terraza / patio",
+      "control": "Piso exterior / evacuación de agua",
+      "tipo": "pregunta_foto",
+      "obligatoria": "si_aplica",
+      "kpi": "Fachadas y terminaciones exteriores",
+      "pregunta": "¿Se observan desagües, pendientes visibles o acumulación de agua en terraza/patio?",
+      "instruccion": "Fotografiar piso y zona de evacuación de agua.",
+      "componentesRevisados": [
+        "Pavimentos",
+        "Pendientes visibles",
+        "Desagües"
+      ],
+      "evidenciaRequerida": "Foto de piso exterior y desagüe si existe.",
+      "resultadoEsperado": [
+        "correcto",
+        "con_hallazgo",
+        "no_aplica",
+        "no_evaluable"
+      ]
+    }
+  ]
+}
