@@ -64,11 +64,20 @@ async function main() {
   }
 
   const { initializeApp } = await import('firebase/app')
+  const { getAuth, signInAnonymously } = await import('firebase/auth')
   const { Timestamp, doc, getFirestore, serverTimestamp, setDoc } = await import(
     'firebase/firestore'
   )
 
   const app = initializeApp(firebaseConfig)
+  let authMode = 'unauthenticated'
+  try {
+    const auth = getAuth(app)
+    await signInAnonymously(auth)
+    authMode = 'anonymous'
+  } catch {
+    authMode = 'unauthenticated'
+  }
   const db = getFirestore(app)
 
   const token = crypto.randomUUID()
@@ -96,6 +105,7 @@ async function main() {
   const captureUrl = `https://property-chk.web.app/captura.html?t=${token}`
   const output = {
     ok: true,
+    authMode,
     token,
     inspectionId,
     slotCount: slotPayload.length,

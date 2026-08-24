@@ -39,3 +39,5 @@ Variables de entorno requeridas:
 - `VITE_FIREBASE_APP_ID`
 
 Si el upload funciona, el script imprime JSON con `captureUrl`.
+
+Nota: el script intenta autenticación anónima en Firebase antes de escribir el token, porque algunos proyectos permiten escritura sólo para usuarios autenticados.
